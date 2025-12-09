@@ -1,0 +1,27 @@
+table {
+  width: 70%;
+  margin: 40px auto; 
+  border-collapse: collapse;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+}
+
+th {
+  background: #f4f4f4;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background: #fafafa;
+}
+
+img {
+  border-radius: 50%;
+}
